@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.light-off{
+    width: 100%;
+    height: 100vh;
+    background: #444;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+}
+.light-off i{
+    font-size: 3em;
+    color: black;
+    transition: all ease-in 0.2s;
+}
+.light-off button{
+    width: 80px;
+    height: 40px;
+    font-weight: 520;
+    cursor: pointer;
+    background: transparent;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid black;
+    color: black;
+    transition: all ease-in 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); 
+}
+button:active{
+    scale: 0.9;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+
+}
+
+.light-on{
+    width: 100%;
+    height: 100vh;
+    background: lavender;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+}
+.light-on i{
+    font-size: 3em;
+    color: white;
+    transition: all ease-in 0.2s;
+    filter: drop-shadow(0px -15px 15px rgba(265, 265, 0.5, 0.8));
+}
+.light-on button{
+    width: 80px;
+    height: 40px;
+    font-weight: 520;
+    cursor: pointer;
+    background: lavender;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid #33333336;
+    color: #333;
+    transition: all ease-in 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
